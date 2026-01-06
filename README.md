@@ -10,7 +10,7 @@
 ## 💼 What I'm Currently Working On
 - Building Java projects for coursework and self-learning
 - Exploring open-source contributions on GitHub
-- Football content creation and social media
+- Building a Server for my personal use using Open Media Vault
 
 ## 🌱 What I'm Currently Learning
 - C++ fundamentals and intermediate concepts
