@@ -1,53 +1,56 @@
-# 👋 Hi there! Welcome to my GitHub Profile
+![coding gif](https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExd3RvNmw0NnNxYnlkZTZmcjh2NnVsMGlkdGtxbGtteWVhN29lc29hYSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/L1R1tvI9svkIWwpVYr/giphy.gif)
 
-## 🚀 About Me
-- 🎓 Computer Science student from Chennai
-- 💻 Skills: Python 🐍 | Java ☕ | SwiftUI 🍏 | C 💡
-- 📘 Currently Learning: C++ ➕➕ and Machine Learning 🤖
-- ⚽ I love to play football
-- 💡 Hobbies: Exploring tech, gadgets, and new trends
+# Hi there! Welcome to my GitHub Profile
 
-## 💼 What I'm Currently Working On
-- Building Java projects for coursework and self-learning
-- Exploring open-source contributions on GitHub
-- Building a Server for my personal use using Open Media Vault
+## About Me
+- Computer Science student from Chennai
+- Passionate about building projects and exploring new tech
+- Currently Learning: Machine Learning and trying to build agents
+- Hobbies: Exploring tech, gadgets, and new trends
 
-## 🌱 What I'm Currently Learning
-- C++ fundamentals and intermediate concepts
-- Machine Learning basics, models and applications
+## Looking to Collaborate On
+- Web development projects
+- Contributing on Open Source software
+- Building AI Agents
 
-## 👯 Looking to Collaborate On
-- Web and Android development projects
-- Open Source software in education or health
-- Football and anime-themed apps/platforms
+## How to Reach Me
 
-## 🤔 Looking for Help With
-- Advanced algorithms in Java and Python
-- DevOps and cloud platforms
-- Best practices in database design
-
-## 📬 Contact Me
-
-[![Mail](https://img.shields.io/badge/Mail-green?logo=gmail&logoColor=white)](mailto:nithispandiyan24110332@snuchennai.edu.in)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0072b1?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nithispandiyan/)
-
-## ⚡ Fun Fact
-- Can solve a Rubik's Cube
-- Likes to find correlations between football strategies and coding!
+[![Mail](https://img.shields.io/badge/Gmail-nithispandiyan24110332-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:nithispandiyan24110332@snuchennai.edu.in)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-nithispandiyan-0072b1?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nithispandiyan/)
 
 ---
 
-### 🛠️ Technologies & Tools
-- Python | Java | C | SwiftUI | MySQL | Git | VS Code | Android Studio
+## Programming Languages
 
-### 📊 GitHub Stats
-- Recently contributed to open source repos
-- Building an education-focused Java project
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white)
 
+---
 
-### 🎯 Goals for 2025
-- Master C++ and Machine Learning
-- Successfully publish an open-source football dashboard
+## Machine Learning & Data
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+
+---
+
+## Databases
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+---
+
+## Tools & Platforms
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white)
+![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white)
 
 ---
 
