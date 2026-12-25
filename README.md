@@ -2,6 +2,14 @@
 👋 Hi, I'm Nithis Pandiyan J<br>I’m a Computer Science Engineering student at SNU Chennai specializing in IoT, <br>with a heavy focus on Full-Stack Development and AI. <br>I love building tools that automate workflows and bridge the gap between hardware and software.
 
 
+## 🚀 Featured project
+
+### [Latent](https://github.com/nithis-057/Latent) · BTC/USDT paper trading
+
+I built Latent to see how much of a price gap between Binance and Coinbase survives fees and slippage. The dashboard lets you switch between simulated and live quotes, adjust the trade size, and see why each paper trade went through or was skipped.
+
+**[Try the live dashboard](https://nithis-057.github.io/Latent/)** · [Explore the Python scanner and dashboard code](https://github.com/nithis-057/Latent)
+
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/Nithish.dmg) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/nithispandiyan) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:nithiswork@gmail.com) 
 
